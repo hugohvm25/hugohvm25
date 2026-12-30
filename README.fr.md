@@ -13,7 +13,7 @@
 
 🔎 Je suis aussi curieux de savoir - La technologie
 
-✒️ J'aime dans mon temps libre - Anime, Jeux électroniques, Entretien du matériel, Camping ;
+✒️ J'aime faire des choses pendant mon temps libre - Animes, Jeux électroniques, Entretien du matériel, Camping ;
 
 <!-- (Aqui você pode adicionar tecnologias que aprendeu no curso, já listamos algumas delas, e outras que já domina)) -->
 
@@ -31,7 +31,7 @@
 
 * * *
 
-### 🚀 Frameworks et bibliothèques
+### 🚀 Frameworks e bibliotecas
 
 <div align="right">
   
@@ -60,7 +60,7 @@
 
 <!-- (Já colocar tecnologias do On Demand que aprende no curso)) -->
 
-### J'étudie... 🧩
+### Eu estou estudando... 🧩
 
 <!-- (Aqui você pode adicionar tecnologias que está estudando, inclusive para aumentar essa lista você listamos algumas das tecnologias ensinadas na nossa [Assinatura On Demand](https://cubos.academy/cubosondemand)) -->
 
@@ -83,8 +83,8 @@
 
 <div align="right">
   <a href="mailto:hgmello25@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/seu-usuário-aqui" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/hugohvm25" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+  <a href="https://instagram.com/hugo_hvm" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/hugo-verissimo-de-mello/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
 </div>
 
 * * *
@@ -93,8 +93,8 @@
 
 <div align="center">
   <a href="https://github.com/hugohvm25">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hugohvm25&layout=compact&langs_count=7&theme=dracula"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hugohvm25&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="./profile/top-langs.svg"/>
+    <img height="180em" src="./profile/stats.svg"/>
   </a>
 </div>
 
