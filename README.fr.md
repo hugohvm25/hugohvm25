@@ -2,7 +2,7 @@
 
 ### Sur moi
 
-💻 Je suis développeur Fullstack - Focus Back-end
+💻 Je suis développeur Fullstack - Focus Backend
 
 <!-- Isso é um comentário, não irá aparecer no seu perfil
 (Abaixo você seleciona o curso que você está fazendo no momento) -->
@@ -31,7 +31,7 @@
 
 * * *
 
-### 🚀 Frameworks e bibliotecas
+### 🚀 Frameworks et bibliothèques
 
 <div align="right">
   
