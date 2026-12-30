@@ -2,14 +2,14 @@
 
 ### Sur moi
 
-💻 Je suis développeur Fullstack - Focus Backend
+💻 Je suis développeur Fullstack - Focus Back-end
 
 <!-- Isso é um comentário, não irá aparecer no seu perfil
 (Abaixo você seleciona o curso que você está fazendo no momento) -->
 
 🎓 Informaticien au Centro Universitário Serra dos Órgãos - UNIFESO
 
-👩‍💻 Je travaille actuellement comme analyste technologique au département d'enseignement à distance - UNIFESO
+👩‍💻 Atualmente eu trabalho como Analista de Tecnologia na Direção de Educação a Distância - UNIFESO
 
 🔎 Je suis aussi curieux de savoir - La technologie
 
@@ -60,7 +60,7 @@
 
 <!-- (Já colocar tecnologias do On Demand que aprende no curso)) -->
 
-### Eu estou estudando... 🧩
+### J'étudie... 🧩
 
 <!-- (Aqui você pode adicionar tecnologias que está estudando, inclusive para aumentar essa lista você listamos algumas das tecnologias ensinadas na nossa [Assinatura On Demand](https://cubos.academy/cubosondemand)) -->
 
